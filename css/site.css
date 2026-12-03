@@ -98,7 +98,8 @@ h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;margin:0}
 .clients{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px;margin-top:16px}
 .clients img{width:auto;filter:brightness(0);opacity:.78}
 
-.social{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:8px}
+.connect{margin:16px 0 -8px!important;font-size:14px!important;font-weight:600;color:var(--blue)}
+.social{display:flex;flex-wrap:wrap;gap:12px 28px}
 .social a{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--ink)}
 .social a:hover{color:var(--blue)}
 .social svg{flex:none}
