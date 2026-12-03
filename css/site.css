@@ -91,7 +91,7 @@ h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;margin:0}
 
 /* about */
 .about{padding:80px var(--pad);background:var(--blush);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:start}
-.headshot{width:100%;max-width:400px;aspect-ratio:1;object-fit:cover;border-radius:999px 999px 4px 4px}
+.headshot{width:100%;height:auto;max-width:400px;aspect-ratio:1;object-fit:cover;border-radius:999px 999px 4px 4px}
 .about-text{display:flex;flex-direction:column;gap:20px;max-width:640px}
 .about-text h2{font-size:48px;letter-spacing:-.03em}
 .about-text p{margin:0;font-size:18px;line-height:1.65}
