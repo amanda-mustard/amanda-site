@@ -1,0 +1,59 @@
+# Settings for the visual editor, Pages CMS (https://pagescms.org).
+media:
+  input: images/uploads
+  output: /images/uploads
+
+content:
+  - name: portfolio
+    label: Portfolio
+    type: file
+    path: content/portfolio.json
+    fields:
+      - name: pieces
+        label: Pieces (in order; the first 12 are featured)
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Image
+            type: image
+            required: true
+          - name: alt
+            label: Description (for screen readers and Google)
+            type: string
+            required: true
+          - name: categories
+            label: Categories
+            type: select
+            options:
+              multiple: true
+              values: [Books, Editorial, People, Animals, Lettering, Landscapes, Interiors, Pattern, Murals]
+
+  - name: books
+    label: Books
+    type: file
+    path: content/books.json
+    fields:
+      - name: books
+        label: Books
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: description
+            label: One-line description
+            type: string
+          - name: link
+            label: Link to buy
+            type: string
+            required: true
+          - name: cover
+            label: Cover image
+            type: image
+            required: true
+          - name: cover_alt
+            label: Cover description
+            type: string
