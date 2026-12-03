@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "title": "Mother & Daughter Together",
+      "description": "A shared journal for teen girls and their moms",
+      "link": "https://bookshop.org/p/books/mother-and-daughter-together-a-shared-journal-for-teen-girls-their-moms-katie-clemons/20253234?ean=9781728258089",
+      "cover": "/images/books/mother-and-daughter-together.webp",
+      "cover_alt": "Cover of Mother and Daughter Together, with Amanda's hand lettering"
+    },
+    {
+      "title": "Bold, Badass, and Bookish",
+      "description": "Women writers who made history",
+      "link": "https://bookshop.org/p/books/book-buddies-fearless-women-writers-duopress-labs/19667974?ean=9781955834513",
+      "cover": "/images/books/bold-badass-and-bookish.webp",
+      "cover_alt": "Cover of Bold, Badass, and Bookish: women writers on a bookshelf"
+    },
+    {
+      "title": "Love This F*cking Journey for Me",
+      "description": "A self-discovery journal",
+      "link": "https://sourcebooks.com/9781728252247-love-this-fcking-journey-for-me-hc.html",
+      "cover": "/images/books/love-this-journey.webp",
+      "cover_alt": "Cover of Love This F*cking Journey for Me, with tropical leaves and hand lettering"
+    }
+  ]
+}

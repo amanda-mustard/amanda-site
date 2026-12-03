@@ -1,0 +1,523 @@
+{
+  "pieces": [
+    {
+      "image": "/images/work/girl-riding-an-orca-through-a-violet-sea.webp",
+      "alt": "Girl riding an orca through a violet sea",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/cover-of-bold-badass-and-bookish.webp",
+      "alt": "Cover of Bold, Badass, and Bookish",
+      "categories": [
+        "Books"
+      ]
+    },
+    {
+      "image": "/images/work/lettering-it-s-okay-to-not-be-okay.webp",
+      "alt": "Lettering: it's okay to not be okay",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/northern-virginia-magazine-beaches-cover.webp",
+      "alt": "Northern Virginia Magazine beaches cover",
+      "categories": [
+        "Editorial",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/girl-reading-in-a-library-beneath-an-arched-window.webp",
+      "alt": "Girl reading in a library beneath an arched window",
+      "categories": [
+        "Editorial",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/hawaii-dreams-collection-north-shore.webp",
+      "alt": "Hawaii Dreams collection: North Shore",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/lovebirds-pattern.webp",
+      "alt": "Lovebirds pattern",
+      "categories": [
+        "Animals",
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/character-sheet-of-a-princess-a-prince-and-friends.webp",
+      "alt": "Character sheet of a princess, a prince and friends",
+      "categories": [
+        "Books",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/pink-tiger-illustrations.webp",
+      "alt": "Pink tiger illustrations",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/woman-and-a-giant-pigeon-on-a-new-york-street.webp",
+      "alt": "Woman and a giant pigeon on a New York street",
+      "categories": [
+        "Editorial",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/chameleons-on-coral-pink-hills.webp",
+      "alt": "Chameleons on coral pink hills",
+      "categories": [
+        "Animals",
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/nevermore-coordinate-pattern.webp",
+      "alt": "Nevermore coordinate pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/edgar-allan-poe-pattern.webp",
+      "alt": "Edgar Allan Poe pattern",
+      "categories": [
+        "People",
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/picture-book-page-of-a-bird-fishing-from-a-pier.webp",
+      "alt": "Picture-book page of a bird fishing from a pier",
+      "categories": [
+        "Books",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/moonlit-cove-with-violet-cliffs-and-a-full-moon.webp",
+      "alt": "Moonlit cove with violet cliffs and a full moon",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/interior-pages-from-a-shared-journal-for-teen-girl.webp",
+      "alt": "Interior pages from a shared journal for teen girls and their moms",
+      "categories": [
+        "Books",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/picture-book-page-of-a-girl-running-through-a-wild.webp",
+      "alt": "Picture-book page of a girl running through a wildflower meadow",
+      "categories": [
+        "Books",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/picture-book-page-of-a-tiger-cub-roaring-at-teacup.webp",
+      "alt": "Picture-book page of a tiger cub roaring at teacups",
+      "categories": [
+        "Books",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/tiger-face-illustrations.webp",
+      "alt": "Tiger face illustrations",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/grocery-still-life-of-candy-beans-and-peppers-over.webp",
+      "alt": "Grocery still life of candy, beans and peppers over a receipt",
+      "categories": [
+        "Editorial"
+      ]
+    },
+    {
+      "image": "/images/work/peter-pan-flying-over-a-pirate-ship.webp",
+      "alt": "Peter Pan flying over a pirate ship",
+      "categories": [
+        "Books",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/lettered-portrait-women-belong-in-all-places-where.webp",
+      "alt": "Lettered portrait: women belong in all places where decisions are being made",
+      "categories": [
+        "People",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/lettered-portrait-with-flowers-storms-make-trees-t.webp",
+      "alt": "Lettered portrait with flowers: storms make trees take deeper roots",
+      "categories": [
+        "People",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/black-lives-are-precious-mural.webp",
+      "alt": "Black Lives Are Precious mural",
+      "categories": [
+        "Lettering",
+        "Murals"
+      ]
+    },
+    {
+      "image": "/images/work/merry-everything-from-baltimore-mural.webp",
+      "alt": "Merry Everything from Baltimore mural",
+      "categories": [
+        "Lettering",
+        "Murals"
+      ]
+    },
+    {
+      "image": "/images/work/pink-ladies-from-grease.webp",
+      "alt": "Pink Ladies from Grease",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/couple-at-a-drive-in-from-grease.webp",
+      "alt": "Couple at a drive-in from Grease",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/warm-caf-interior.webp",
+      "alt": "Warm café interior",
+      "categories": [
+        "Editorial",
+        "Interiors"
+      ]
+    },
+    {
+      "image": "/images/work/johns-hopkins-booklet-mockups.webp",
+      "alt": "Johns Hopkins booklet mockups",
+      "categories": [
+        "Editorial",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/johns-hopkins-coloring-book-mockups.webp",
+      "alt": "Johns Hopkins coloring book mockups",
+      "categories": [
+        "Editorial",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/woman-in-a-pink-coat-and-green-beret.webp",
+      "alt": "Woman in a pink coat and green beret",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/lettered-portrait-the-american-dream-belongs-to-al.webp",
+      "alt": "Lettered portrait: the American dream belongs to all of us",
+      "categories": [
+        "People",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/happy-holidays-lettering.webp",
+      "alt": "Happy holidays lettering",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/hawaii-dreams-collection-cove.webp",
+      "alt": "Hawaii Dreams collection: cove",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/homebody-collection-desert-room.webp",
+      "alt": "Homebody collection: desert room",
+      "categories": [
+        "Interiors"
+      ]
+    },
+    {
+      "image": "/images/work/homebody-collection-cozy-room.webp",
+      "alt": "Homebody collection: cozy room",
+      "categories": [
+        "Interiors"
+      ]
+    },
+    {
+      "image": "/images/work/haleiwa-botanical-pattern.webp",
+      "alt": "Haleiwa botanical pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/hawaii-dreams-collection-mokoli-i.webp",
+      "alt": "Hawaii Dreams collection: Mokoli'i",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/lush-botanical-frame.webp",
+      "alt": "Lush botanical frame",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/garden-pattern.webp",
+      "alt": "Garden pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/pink-koi-pattern.webp",
+      "alt": "Pink koi pattern",
+      "categories": [
+        "Animals",
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/midcentury-nutcracker-pattern.webp",
+      "alt": "Midcentury nutcracker pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/girl-on-a-moonlit-beach.webp",
+      "alt": "Girl on a moonlit beach",
+      "categories": [
+        "Books",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/haleiwa-coordinate-pattern.webp",
+      "alt": "Haleiwa coordinate pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/kohekohe-bird-among-tropical-leaves.webp",
+      "alt": "ʻĀkohekohe bird among tropical leaves",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/diamond-head-framed-by-tropical-leaves.webp",
+      "alt": "Diamond Head framed by tropical leaves",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/tiger-in-a-framed-jungle-garden.webp",
+      "alt": "Tiger in a framed jungle garden",
+      "categories": [
+        "Landscapes",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/alphabet-of-iconic-women-poster.webp",
+      "alt": "Alphabet of iconic women poster",
+      "categories": [
+        "Lettering",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/lettering-slay-the-day.webp",
+      "alt": "Lettering: slay the day",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/abstract-tropical-landscape-under-a-pink-moon.webp",
+      "alt": "Abstract tropical landscape under a pink moon",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/cheetah-repeat-pattern.webp",
+      "alt": "Cheetah repeat pattern",
+      "categories": [
+        "Pattern",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/lettering-art-takes-patience.webp",
+      "alt": "Lettering: art takes patience",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/lettering-stronger-together.webp",
+      "alt": "Lettering: stronger together",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/origami-egrets-and-blossoms-pattern.webp",
+      "alt": "Origami egrets and blossoms pattern",
+      "categories": [
+        "Pattern",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/pink-beach-beneath-a-blue-mountain.webp",
+      "alt": "Pink beach beneath a blue mountain",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/landscape-with-lettering-observe-everything-so-i-c.webp",
+      "alt": "Landscape with lettering: observe everything so I can create something",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/landscape-with-lettering-slowing-down-so-i-can-see.webp",
+      "alt": "Landscape with lettering: slowing down so I can see more",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/pink-lion-resting-among-leaves.webp",
+      "alt": "Pink lion resting among leaves",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/parrot-flying-through-leaves.webp",
+      "alt": "Parrot flying through leaves",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/halo-halo-lettering.webp",
+      "alt": "Halo halo lettering",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/tropical-leaves-throw-pattern.webp",
+      "alt": "Tropical leaves throw pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/hawaii-dreams-collection-overlook.webp",
+      "alt": "Hawaii Dreams collection: overlook",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/wish-you-were-here-lettering-over-a-tropical-islan.webp",
+      "alt": "Wish you were here lettering over a tropical island",
+      "categories": [
+        "Landscapes",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/lettering-sea-la-vie.webp",
+      "alt": "Lettering: sea la vie",
+      "categories": [
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/reminder-illustration-it-ll-never-be-perfect.webp",
+      "alt": "Reminder illustration: it'll never be perfect",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/whale-shark-among-flowers.webp",
+      "alt": "Whale shark among flowers",
+      "categories": [
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/snowy-village-houses-pattern.webp",
+      "alt": "Snowy village houses pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/cocoa-mugs-pattern.webp",
+      "alt": "Cocoa mugs pattern",
+      "categories": [
+        "Pattern"
+      ]
+    },
+    {
+      "image": "/images/work/dragon-pattern.webp",
+      "alt": "Dragon pattern",
+      "categories": [
+        "Pattern",
+        "Animals"
+      ]
+    },
+    {
+      "image": "/images/work/moth-pattern.webp",
+      "alt": "Moth pattern",
+      "categories": [
+        "Animals",
+        "Pattern"
+      ]
+    }
+  ]
+}
