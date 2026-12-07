@@ -128,14 +128,6 @@
       ]
     },
     {
-      "image": "/images/work/lovebirds-pattern.webp",
-      "alt": "Lovebirds pattern",
-      "categories": [
-        "Animals",
-        "Pattern"
-      ]
-    },
-    {
       "image": "/images/work/character-sheet-of-a-princess-a-prince-and-friends.webp",
       "alt": "Character sheet of a princess, a prince and friends",
       "categories": [
@@ -148,21 +140,6 @@
       "alt": "Pink tiger illustrations",
       "categories": [
         "Animals"
-      ]
-    },
-    {
-      "image": "/images/work/nevermore-coordinate-pattern.webp",
-      "alt": "Nevermore coordinate pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/edgar-allan-poe-pattern.webp",
-      "alt": "Edgar Allan Poe pattern",
-      "categories": [
-        "People",
-        "Pattern"
       ]
     },
     {
@@ -293,46 +270,10 @@
       ]
     },
     {
-      "image": "/images/work/haleiwa-botanical-pattern.webp",
-      "alt": "Haleiwa botanical pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
       "image": "/images/work/hawaii-dreams-collection-mokoli-i.webp",
       "alt": "Hawaii Dreams collection: Mokoli'i",
       "categories": [
         "Landscapes"
-      ]
-    },
-    {
-      "image": "/images/work/lush-botanical-frame.webp",
-      "alt": "Lush botanical frame",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/garden-pattern.webp",
-      "alt": "Garden pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/pink-koi-pattern.webp",
-      "alt": "Pink koi pattern",
-      "categories": [
-        "Animals",
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/midcentury-nutcracker-pattern.webp",
-      "alt": "Midcentury nutcracker pattern",
-      "categories": [
-        "Pattern"
       ]
     },
     {
@@ -341,13 +282,6 @@
       "categories": [
         "Books",
         "People"
-      ]
-    },
-    {
-      "image": "/images/work/haleiwa-coordinate-pattern.webp",
-      "alt": "Haleiwa coordinate pattern",
-      "categories": [
-        "Pattern"
       ]
     },
     {
@@ -395,14 +329,6 @@
       ]
     },
     {
-      "image": "/images/work/cheetah-repeat-pattern.webp",
-      "alt": "Cheetah repeat pattern",
-      "categories": [
-        "Pattern",
-        "Animals"
-      ]
-    },
-    {
       "image": "/images/work/lettering-art-takes-patience.webp",
       "alt": "Lettering: art takes patience",
       "categories": [
@@ -414,14 +340,6 @@
       "alt": "Lettering: stronger together",
       "categories": [
         "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/origami-egrets-and-blossoms-pattern.webp",
-      "alt": "Origami egrets and blossoms pattern",
-      "categories": [
-        "Pattern",
-        "Animals"
       ]
     },
     {
@@ -460,13 +378,6 @@
       ]
     },
     {
-      "image": "/images/work/tropical-leaves-throw-pattern.webp",
-      "alt": "Tropical leaves throw pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
       "image": "/images/work/hawaii-dreams-collection-overlook.webp",
       "alt": "Hawaii Dreams collection: overlook",
       "categories": [
@@ -492,36 +403,6 @@
       "alt": "Whale shark among flowers",
       "categories": [
         "Animals"
-      ]
-    },
-    {
-      "image": "/images/work/snowy-village-houses-pattern.webp",
-      "alt": "Snowy village houses pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/cocoa-mugs-pattern.webp",
-      "alt": "Cocoa mugs pattern",
-      "categories": [
-        "Pattern"
-      ]
-    },
-    {
-      "image": "/images/work/dragon-pattern.webp",
-      "alt": "Dragon pattern",
-      "categories": [
-        "Pattern",
-        "Animals"
-      ]
-    },
-    {
-      "image": "/images/work/moth-pattern.webp",
-      "alt": "Moth pattern",
-      "categories": [
-        "Animals",
-        "Pattern"
       ]
     }
   ]
