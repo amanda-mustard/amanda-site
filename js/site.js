@@ -1,6 +1,6 @@
 // Amanda Mustard Illustration: portfolio grid, filters, lightbox, books shelf, contact form.
 (function () {
-  const CATS = ['All', 'Books', 'Editorial', 'People', 'Animals', 'Lettering', 'Landscapes', 'Interiors', 'Pattern', 'Murals'];
+  const CATS = ['All', 'Editorial', 'Books', 'People', 'Animals', 'Lettering', 'Landscapes', 'Interiors', 'Pattern', 'Murals'];
   const FEATURED = 12; // how many pieces "All" shows before "Show all"
 
   const chipsEl = document.querySelector('.chips');

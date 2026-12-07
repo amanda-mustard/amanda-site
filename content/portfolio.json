@@ -1,6 +1,98 @@
 {
   "pieces": [
     {
+      "image": "/images/work/northern-virginia-magazine-beaches-cover.webp",
+      "alt": "Northern Virginia Magazine beaches cover",
+      "categories": [
+        "Editorial",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/girl-reading-in-a-library-beneath-an-arched-window.webp",
+      "alt": "Girl reading in a library beneath an arched window",
+      "categories": [
+        "Editorial",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/lettered-portrait-with-flowers-storms-make-trees-t.webp",
+      "alt": "Lettered portrait with flowers: storms make trees take deeper roots",
+      "categories": [
+        "People",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/lettered-portrait-women-belong-in-all-places-where.webp",
+      "alt": "Lettered portrait: women belong in all places where decisions are being made",
+      "categories": [
+        "People",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/reminder-illustration-it-ll-never-be-perfect.webp",
+      "alt": "Reminder illustration: it'll never be perfect",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/johns-hopkins-booklet-mockups.webp",
+      "alt": "Johns Hopkins booklet mockups",
+      "categories": [
+        "Editorial",
+        "Lettering"
+      ]
+    },
+    {
+      "image": "/images/work/grocery-still-life-of-candy-beans-and-peppers-over.webp",
+      "alt": "Grocery still life of candy, beans and peppers over a receipt",
+      "categories": [
+        "Editorial"
+      ]
+    },
+    {
+      "image": "/images/work/woman-and-a-giant-pigeon-on-a-new-york-street.webp",
+      "alt": "Woman and a giant pigeon on a New York street",
+      "categories": [
+        "Editorial",
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/warm-caf-interior.webp",
+      "alt": "Warm café interior",
+      "categories": [
+        "Editorial",
+        "Interiors"
+      ]
+    },
+    {
+      "image": "/images/work/woman-in-a-pink-coat-and-green-beret.webp",
+      "alt": "Woman in a pink coat and green beret",
+      "categories": [
+        "People"
+      ]
+    },
+    {
+      "image": "/images/work/chameleons-on-coral-pink-hills.webp",
+      "alt": "Chameleons on coral pink hills",
+      "categories": [
+        "Animals",
+        "Landscapes"
+      ]
+    },
+    {
+      "image": "/images/work/landscape-with-lettering-slowing-down-so-i-can-see.webp",
+      "alt": "Landscape with lettering: slowing down so I can see more",
+      "categories": [
+        "Landscapes"
+      ]
+    },
+    {
       "image": "/images/work/girl-riding-an-orca-through-a-violet-sea.webp",
       "alt": "Girl riding an orca through a violet sea",
       "categories": [
@@ -19,22 +111,6 @@
       "alt": "Lettering: it's okay to not be okay",
       "categories": [
         "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/northern-virginia-magazine-beaches-cover.webp",
-      "alt": "Northern Virginia Magazine beaches cover",
-      "categories": [
-        "Editorial",
-        "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/girl-reading-in-a-library-beneath-an-arched-window.webp",
-      "alt": "Girl reading in a library beneath an arched window",
-      "categories": [
-        "Editorial",
-        "People"
       ]
     },
     {
@@ -65,22 +141,6 @@
       "alt": "Pink tiger illustrations",
       "categories": [
         "Animals"
-      ]
-    },
-    {
-      "image": "/images/work/woman-and-a-giant-pigeon-on-a-new-york-street.webp",
-      "alt": "Woman and a giant pigeon on a New York street",
-      "categories": [
-        "Editorial",
-        "People"
-      ]
-    },
-    {
-      "image": "/images/work/chameleons-on-coral-pink-hills.webp",
-      "alt": "Chameleons on coral pink hills",
-      "categories": [
-        "Animals",
-        "Landscapes"
       ]
     },
     {
@@ -145,34 +205,11 @@
       ]
     },
     {
-      "image": "/images/work/grocery-still-life-of-candy-beans-and-peppers-over.webp",
-      "alt": "Grocery still life of candy, beans and peppers over a receipt",
-      "categories": [
-        "Editorial"
-      ]
-    },
-    {
       "image": "/images/work/peter-pan-flying-over-a-pirate-ship.webp",
       "alt": "Peter Pan flying over a pirate ship",
       "categories": [
         "Books",
         "People"
-      ]
-    },
-    {
-      "image": "/images/work/lettered-portrait-women-belong-in-all-places-where.webp",
-      "alt": "Lettered portrait: women belong in all places where decisions are being made",
-      "categories": [
-        "People",
-        "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/lettered-portrait-with-flowers-storms-make-trees-t.webp",
-      "alt": "Lettered portrait with flowers: storms make trees take deeper roots",
-      "categories": [
-        "People",
-        "Lettering"
       ]
     },
     {
@@ -206,34 +243,11 @@
       ]
     },
     {
-      "image": "/images/work/warm-caf-interior.webp",
-      "alt": "Warm café interior",
-      "categories": [
-        "Editorial",
-        "Interiors"
-      ]
-    },
-    {
-      "image": "/images/work/johns-hopkins-booklet-mockups.webp",
-      "alt": "Johns Hopkins booklet mockups",
-      "categories": [
-        "Editorial",
-        "Lettering"
-      ]
-    },
-    {
       "image": "/images/work/johns-hopkins-coloring-book-mockups.webp",
       "alt": "Johns Hopkins coloring book mockups",
       "categories": [
         "Editorial",
         "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/woman-in-a-pink-coat-and-green-beret.webp",
-      "alt": "Woman in a pink coat and green beret",
-      "categories": [
-        "People"
       ]
     },
     {
@@ -419,13 +433,6 @@
       ]
     },
     {
-      "image": "/images/work/landscape-with-lettering-slowing-down-so-i-can-see.webp",
-      "alt": "Landscape with lettering: slowing down so I can see more",
-      "categories": [
-        "Landscapes"
-      ]
-    },
-    {
       "image": "/images/work/pink-lion-resting-among-leaves.webp",
       "alt": "Pink lion resting among leaves",
       "categories": [
@@ -473,13 +480,6 @@
       "alt": "Lettering: sea la vie",
       "categories": [
         "Lettering"
-      ]
-    },
-    {
-      "image": "/images/work/reminder-illustration-it-ll-never-be-perfect.webp",
-      "alt": "Reminder illustration: it'll never be perfect",
-      "categories": [
-        "People"
       ]
     },
     {
