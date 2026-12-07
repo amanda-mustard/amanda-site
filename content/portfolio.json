@@ -71,10 +71,11 @@
       ]
     },
     {
-      "image": "/images/work/woman-in-a-pink-coat-and-green-beret.webp",
-      "alt": "Woman in a pink coat and green beret",
+      "image": "/images/work/wish-you-were-here-lettering-over-a-tropical-islan.webp",
+      "alt": "Wish you were here lettering over a tropical island",
       "categories": [
-        "People"
+        "Landscapes",
+        "Lettering"
       ]
     },
     {
@@ -468,11 +469,10 @@
       ]
     },
     {
-      "image": "/images/work/wish-you-were-here-lettering-over-a-tropical-islan.webp",
-      "alt": "Wish you were here lettering over a tropical island",
+      "image": "/images/work/woman-in-a-pink-coat-and-green-beret.webp",
+      "alt": "Woman in a pink coat and green beret",
       "categories": [
-        "Landscapes",
-        "Lettering"
+        "People"
       ]
     },
     {
