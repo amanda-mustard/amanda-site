@@ -40,7 +40,7 @@ h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;margin:0}
 .magic{background:linear-gradient(90deg,#3B56C5 0%,#BF6FCD 50%,#E8664C 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shimmer 6s ease-in-out infinite alternate}
 .magic.light{background-image:linear-gradient(90deg,#ECC4F1 0%,#FFBFAE 50%,#FFE1C7 100%)}
 @keyframes shimmer{to{background-position:100% 0}}
-.hero-side{display:flex;flex-direction:column;gap:16px;max-width:320px;padding-bottom:8px}
+.hero-side{display:flex;flex-direction:column;gap:16px;max-width:360px;padding-bottom:8px}
 .hero-side p{margin:0;font-size:17px;line-height:1.55;color:var(--muted)}
 .see-all{font-weight:600;font-size:15px;color:var(--blue);align-self:flex-start}
 .strip{overflow:hidden;padding-bottom:8px}
