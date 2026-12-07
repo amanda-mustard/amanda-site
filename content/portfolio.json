@@ -86,10 +86,11 @@
       ]
     },
     {
-      "image": "/images/work/landscape-with-lettering-slowing-down-so-i-can-see.webp",
-      "alt": "Landscape with lettering: slowing down so I can see more",
+      "image": "/images/work/johns-hopkins-coloring-book-mockups.webp",
+      "alt": "Johns Hopkins coloring book mockups",
       "categories": [
-        "Landscapes"
+        "Editorial",
+        "Lettering"
       ]
     },
     {
@@ -243,11 +244,10 @@
       ]
     },
     {
-      "image": "/images/work/johns-hopkins-coloring-book-mockups.webp",
-      "alt": "Johns Hopkins coloring book mockups",
+      "image": "/images/work/landscape-with-lettering-slowing-down-so-i-can-see.webp",
+      "alt": "Landscape with lettering: slowing down so I can see more",
       "categories": [
-        "Editorial",
-        "Lettering"
+        "Landscapes"
       ]
     },
     {
